@@ -1,0 +1,41 @@
+{
+  "categories": [
+    {
+      "name": "Kaffee & Espresso",
+      "items": [
+        {"name": "Espresso", "price": "€2.50", "description": "Klassischer italienischer Espresso"},
+        {"name": "Cappuccino", "price": "€3.50", "description": "Mit cremigem Milchschaum"},
+        {"name": "Latte Macchiato", "price": "€3.80", "description": "Geschichteter Kaffeegenuss"},
+        {"name": "Americano", "price": "€3.00", "description": "Espresso mit heißem Wasser"},
+        {"name": "Flat White", "price": "€3.80", "description": "Australische Kaffeespezialität"}
+      ]
+    },
+    {
+      "name": "Spezialitäten",
+      "items": [
+        {"name": "Café Latte", "price": "€3.80", "description": "Cremiger Milchkaffee"},
+        {"name": "Mokka", "price": "€4.00", "description": "Mit Schokolade und Sahne"},
+        {"name": "Iced Coffee", "price": "€4.20", "description": "Erfrischend kalt serviert"},
+        {"name": "Cold Brew", "price": "€4.50", "description": "Kalt gebrühter Kaffee"}
+      ]
+    },
+    {
+      "name": "Kuchen & Gebäck",
+      "items": [
+        {"name": "Croissant", "price": "€2.50", "description": "Frisch gebacken"},
+        {"name": "Apfelstrudel", "price": "€4.20", "description": "Hausgemacht mit Vanillesauce"},
+        {"name": "Käsekuchen", "price": "€4.50", "description": "Berliner Klassiker"},
+        {"name": "Schokokuchen", "price": "€4.00", "description": "Saftig und schokoladig"}
+      ]
+    },
+    {
+      "name": "Frühstück",
+      "items": [
+        {"name": "Kleines Frühstück", "price": "€6.50", "description": "Brötchen, Butter, Marmelade, Kaffee"},
+        {"name": "Großes Frühstück", "price": "€10.50", "description": "Brötchen, Aufschnitt, Käse, Ei, Kaffee"},
+        {"name": "Veganes Frühstück", "price": "€9.50", "description": "Pflanzliche Aufstriche, Gemüse, Obst"}
+      ]
+    }
+  ],
+  "note": "Alle Preise sind Schätzungen basierend auf typischen Berlin Café-Preisen"
+}

@@ -1,0 +1,25 @@
+{
+  "google_rating": "4.5/5",
+  "total_reviews": "2",
+  "source": "germany-places.com",
+  "reviews": [
+    {
+      "author": "Berlin Local",
+      "rating": 5,
+      "text": "Guter Kaffee - wirklich ausgezeichnet! Die Atmosphäre ist perfekt zum Allein speisen.",
+      "date": "2024"
+    },
+    {
+      "author": "Coffee Enthusiast",
+      "rating": 4,
+      "text": "Gemütliches Café in Wedding. Freundlicher Service und schöne Lage an der Wollankstraße.",
+      "date": "2024"
+    }
+  ],
+  "features": [
+    "Guter Kaffee",
+    "Allein speisen",
+    "Gemütliche Atmosphäre",
+    "Zentrale Lage in Wedding"
+  ]
+}

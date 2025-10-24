@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://f246632.github.io/211_M-Lounge/sitemap.xml
